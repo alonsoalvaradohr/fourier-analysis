@@ -1,10 +1,10 @@
-# Proyecto 08: Demostración de Análisis de Fourier (Series y Transformada)
+# Fourier Analysis
 
-**Dominio:** Física Matemática / Análisis Armónico  
-**Estado:** FASE 1: ESTRUCTURA MINIMA CREADA / PENDIENTE DE ESPECIFICACION DETALLADA  
-**Gobernanza Raíz:** [../README.md](../README.md) | [../GOAL.md](../GOAL.md) | [../AGENTS.md](../AGENTS.md) | [../PLAN.md](../PLAN.md)
+**Series, transformada y síntesis espectral**
 
----
+**Estado:** Estructura inicial; no hay dossier final publicado. · `TATTO-08`
+
+[Atlas de ingeniería visual](https://github.com/alonsoalvaradohr/engineering-visual-atlas) · [Objetivo](GOAL.md) · [Plan](PLAN.md)
 
 ## 1. Alcance Preliminar
 
@@ -32,3 +32,11 @@ Demostración matemática de la expansión en Series de Fourier, ortogonalidad e
 ├── simulations/       # Modelos verificables (python, matlab)
 └── attachments/       # Entregables consolidados
 ```
+
+## Próximo entregable
+
+Definir la demostración de ortogonalidad, expansión y síntesis de Fourier; incorporar gráfica reproducible y validación numérica conforme al plan.
+
+---
+
+**Licencia:** [licencia publicada del Atlas (CERN-OHL-S-2.0)](https://github.com/alonsoalvaradohr/engineering-visual-atlas/blob/main/LICENSE). Este repositorio independiente no incorpora actualmente un archivo `LICENSE` propio; el enlace no amplía por sí mismo los permisos de reutilización.
